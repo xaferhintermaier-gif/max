@@ -1,0 +1,27 @@
+{
+  "name": "Health OS",
+  "short_name": "HealthOS",
+  "description": "Personal behavioral regulation system for sleep, circadian rhythm, exercise, and nutrition",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAA6ElEQVR4nO2WQQ6CMBBFB+MJ3HgCT6An0BPoDbiBJ9ATuHQFJ1Bsgw1NqYVOC8TElyy6+J3XaWcA/hbgDlwBG/gON+ACjIC+jwJOQJWiLKY/gVPTBZyBMrJnAnRtdSeBtZJgDQxtdXSVBF1gY6uzVBJ0gY2tTqEk6AIbWx2nksAGtrY6Y3yZA09gp+RhvVDL+S9AAfs0lbRJc3flTCuzUSAznfBjfxSQcy4LOAO5kuAKDIGzkqAEhsBVSVAAQ6BQEpj3t1N/Cz3nO2DoIgkMUfv/TgvNQ87A6XevAh5ArW3+mrkDr8hM5/wP+gCZ9oBetJ0SJAAAAABJRU5ErkJggg==",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAA6ElEQVR4nO2WQQ6CMBBFB+MJ3HgCT6An0BPoDbiBJ9ATuHQFJ1Bsgw1NqYVOC8TElyy6+J3XaWcA/hbgDlwBG/gON+ACjIC+jwJOQJWiLKY/gVPTBZyBMrJnAnRtdSeBtZJgDQxtdXSVBF1gY6uzVBJ0gY2tTqEk6AIbWx2nksAGtrY6Y3yZA09gp+RhvVDL+S9AAfs0lbRJc3flTCuzUSAznfBjfxSQcy4LOAO5kuAKDIGzkqAEhsBVSVAAQ6BQEpj3t1N/Cz3nO2DoIgkMUfv/TgvNQ87A6XevAh5ArW3+mrkDr8hM5/wP+gCZ9oBetJ0SJAAAAABJRU5ErkJggg==",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAA6ElEQVR4nO2WQQ6CMBBFB+MJ3HgCT6An0BPoDbiBJ9ATuHQFJ1Bsgw1NqYVOC8TElyy6+J3XaWcA/hbgDlwBG/gON+ACjIC+jwJOQJWiLKY/gVPTBZyBMrJnAnRtdSeBtZJgDQxtdXSVBF1gY6uzVBJ0gY2tTqEk6AIbWx2nksAGtrY6Y3yZA09gp+RhvVDL+S9AAfs0lbRJc3flTCuzUSAznfBjfxSQcy4LOAO5kuAKDIGzkqAEhsBVSVAAQ6BQEpj3t1N/Cz3nO2DoIgkMUfv/TgvNQ87A6XevAh5ArW3+mrkDr8hM5/wP+gCZ9oBetJ0SJAAAAABJRU5ErkJggg==",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
